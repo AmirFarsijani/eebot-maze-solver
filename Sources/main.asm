@@ -198,7 +198,7 @@ ST_LOST     EQU  7                ; line lost: search ahead
 ST_LOSTBK   EQU  8                ; line lost: come back
 ST_STOP     EQU  9                ; stopped, waiting for operator
 ST_DONE     EQU  10               ; back at the start
-NUM_STATES  EQU  12
+NUM_STATES  EQU  11
 
 ;*****************************************************************
 ;* Variable section (RAM $3800-$3FFF on the eebot)               *
